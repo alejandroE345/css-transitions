@@ -1,0 +1,50 @@
+body {
+    background-color: rgb(4, 23, 50)
+}
+
+.nav {
+    background-color:rgb(34, 72, 147);
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav a {
+    color:whitesmoke;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    position: relative;
+    top: 0px;
+    transition: 600ms;
+}
+
+.nav a:hover {
+    background-color: rgb(4, 23, 50);
+    top: -5px;
+}
+
+h1 {
+    text-align:center;
+    color: whitesmoke;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.gallery img {
+    margin: 20px;
+    border-radius: 10px;
+    width: 200px;
+    transition: 300ms;
+}
+
+.gallery img:hover {
+    transform: scale(120%) rotate(10deg) translateY(-20px);
+}
